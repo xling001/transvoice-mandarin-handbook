@@ -19,12 +19,15 @@
 
 # Transfeminine Voice Training Anatomy and Acoustic Norms Knowledgebase (Mandarin Edition)
 
-> **Online Reading Portal**: 👉 **[https://xling001.github.io/transvoice-mandarin-handbook/](https://xling001.github.io/transvoice-mandarin-handbook/)** *(GitHub Pages)*  
-> **Global / Mainland Fast CDN Mirror**: ⚡ **[https://mandarin-tone-formant.pages.dev/](https://mandarin-tone-formant.pages.dev/)** *(Cloudflare Pages worldwide edge CDN)*  
-> **Companion Practice App**: 📻 **[Radio Diary MtF Edition (电波日记)](https://github.com/xling001/radio-diary)** *(Android APK & Source · On-device offline DSP acoustics + External AI export)*  
-> **Online Web Edition (iOS Safari / Desktop Trial & PWA)**: 🌐 **[https://xling001.github.io/radio-diary/](https://xling001.github.io/radio-diary/)** *(Runs 100% locally in your browser; add to iOS Home Screen via Safari)*  
-> **Domestic Fast Download Mirror (Mainland China)**: ⚡ **[Lanzou Cloud Mirror (Passcode: 1cvt)](https://wwbhg.lanzouv.com/b0o0ji4bc)** *(Direct APK download without login)*  
-> **Knowledgebase Source Repo**: 📚 **[xling001/transvoice-mandarin-handbook](https://github.com/xling001/transvoice-mandarin-handbook)**
+## 🔗 Quick Links
+
+| Portal | Description | Link |
+| :--- | :--- | :--- |
+| 📖 **Online Reader (Primary)** | GitHub Pages interactive portal (mobile-friendly, dark mode, search & math rendering) | 👉 [GitHub Pages](https://xling001.github.io/transvoice-mandarin-handbook/) |
+| ⚡ **Online Reader (Fast CDN Mirror)** | Cloudflare Pages global edge CDN (fast access from Mainland China) | 👉 [Cloudflare Mirror](https://mandarin-tone-formant.pages.dev/) |
+| 🌐 **Companion App · Web PWA** | Radio Diary MtF Edition — 100% local in-browser DSP acoustics (iOS Safari / Desktop) | 👉 [Launch Web App](https://xling001.github.io/radio-diary/) |
+| ⚡ **Companion App · China Mirror** | Lanzou Cloud direct Android APK download without login (Passcode: `1cvt`) | 👉 [Lanzou Mirror](https://wwbhg.lanzouv.com/b0o0ji4bc) |
+| 📻 **Companion App · Source Repo** | `radio-diary` open-source repository & official GitHub Releases | 👉 [xling001/radio-diary](https://github.com/xling001/radio-diary) |
 
 > [!NOTE] About This Knowledgebase
 > This knowledgebase is a comprehensive, open-source clinical and community reference manual designed for transfeminine individuals, speech-language pathologists (SLPs), voice coaches, and acoustic explorers navigating Mandarin Chinese vocal transition.  

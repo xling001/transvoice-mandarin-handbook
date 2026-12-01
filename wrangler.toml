@@ -1,6 +1,0 @@
-name = "mandarin-tone-formant"
-compatibility_date = "2024-11-01"
-
-[assets]
-directory = "./docs"
-not_found_handling = "single-page-application"

@@ -17,16 +17,19 @@
   <img src="https://img.shields.io/badge/Phonetics-Mandarin%20Chinese-6C5CE7.svg" alt="Mandarin Phonetics" />
 </p>
 
-> **在线交互阅读主站**：👉 **[https://xling001.github.io/transvoice-mandarin-handbook/](https://xling001.github.io/transvoice-mandarin-handbook/)** （GitHub Pages）  
-> **国内/全球高速镜像站**：⚡ **[https://mandarin-tone-formant.pages.dev/](https://mandarin-tone-formant.pages.dev/)** （Cloudflare 全球 CDN 加速，支持免代理直连）  
-> **配套实践软件**：📻 **[电波日记 MtF 版 (Radio Diary)](https://github.com/xling001/radio-diary)**（Android 安装包 · 零联网离线声学分析 + 外部 AI 导出）  
-> **在线网页版（兼容 iOS / 桌面免安装即用）**：🌐 **[https://xling001.github.io/radio-diary/](https://xling001.github.io/radio-diary/)**（同样纯本地浏览器计算，iOS Safari 可「添加到主屏幕」作为 PWA 使用）  
-> **国内网盘分流下载（免登录不限速）**：⚡ **[蓝奏云高速分流 (密码: 1cvt)](https://wwbhg.lanzouv.com/b0o0ji4bc)**（APK 安装包快速下载）  
-> **知识库 GitHub 仓库**：📚 **[xling001/transvoice-mandarin-handbook](https://github.com/xling001/transvoice-mandarin-handbook)**
+# 跨性别女性嗓音训练解剖与声学常模知识库（普通话版）
+
+## 🔗 快速入口
+
+| 入口 | 说明 | 链接 |
+| :--- | :--- | :--- |
+| 📖 **在线交互阅读（主站）** | GitHub Pages 交互式阅读站（支持移动端适配、暗色模式、目录索引、全文检索与公式渲染） | 👉 [GitHub Pages 阅读站](https://xling001.github.io/transvoice-mandarin-handbook/) |
+| ⚡ **在线交互阅读（国内加速）** | Cloudflare 全球 CDN 镜像站，支持国内免代理直连秒开 | 👉 [Cloudflare 加速镜像](https://mandarin-tone-formant.pages.dev/) |
+| 🌐 **配套实践软件 · 在线网页版** | 电波日记 MtF 版（PWA），iOS Safari / 桌面端免安装即用、100% 本地声学分析 | 👉 [打开电波日记网页版](https://xling001.github.io/radio-diary/) |
+| ⚡ **配套实践软件 · Android 分流** | 蓝奏云免登录高速下载 APK 安装包（提取密码：`1cvt`） | 👉 [蓝奏云高速分流](https://wwbhg.lanzouv.com/b0o0ji4bc) |
+| 📻 **配套实践软件 · 开源仓库** | `radio-diary` 源码、GitHub 官方 Releases 与离线 DSP 引擎 | 👉 [xling001/radio-diary](https://github.com/xling001/radio-diary) |
 
 ---
-
-# 跨性别女性嗓音训练解剖与声学常模知识库（普通话版）
 
 > **理论基石与参考来源**：
 > 1. **解剖学生理学与生物力学**：西奥多·戴蒙（Theodore Dimon）著，钱倩、陈臻 译《嗓音解剖：供歌手、声乐教练和言语治疗师使用的解剖图册》（*Anatomy of the Voice*）及亚历山大姿态力学体系。
